@@ -22,7 +22,7 @@ Become a junior Cloud Security / DevSecOps Engineer, focused on **AWS**.
 ## 📅 Daily Log
 | Day | Date | What I learned |
 |---|---|---|
-| 1 | 28 Nov 2026 | |
+| 1 | 28 Nov 2026 | || 1 | 27 Nov 2026 | Networking basics, devices, firewall/IDS/IPS. First Packet Tracer network (ping + web test). Linux EP1–3, TryHackMe Linux Fundamentals 1, OverTheWire Bandit 0→4. |
 
 ## 🛠️ Tools I'm using
 Cisco Packet Tracer · Wireshark · Ubuntu (WSL + VirtualBox) · TryHackMe · OverTheWire
