@@ -26,6 +26,7 @@ Become a junior Cloud Security / DevSecOps Engineer, focused on **AWS**.
 |---|---|---|
 | 1 | 27 Nov 2026 | Networking basics, devices, firewall/IDS/IPS. First Packet Tracer network (ping + web test). Linux EP1–4, TryHackMe Linux Fundamentals 1, OverTheWire Bandit 0→4. |
 | 2 | 28 Nov 2026 | TCP/IP & OSI, binary, hex, IP addressing, Cisco CLI + config lab, subnetting (passed 4/4 test), packet flows, ARP. Wireshark: HTTP vs HTTPS/TLS. Linux: NetworkChuck EP5–8 complete (apt, services, processes), file permissions (quiz 8/8), OverTheWire Bandit 0→7. |
+| 3 | 29 Nov | TCP vs UDP, 3-way handshake, DNS, VLANs, trunking, STP/BPDU Guard, Wireshark TCP/DNS lab | Bash scripting: variables, $ args, read, if/tests, for/while loops, pipes, grep -v, wc -l, ss -tuln |
 
 ## 🛠️ Tools I'm using
 Cisco Packet Tracer · Wireshark · Ubuntu (WSL + VirtualBox) · TryHackMe · OverTheWire
